@@ -12,9 +12,8 @@ The image security gate blocks the change.
 - Trivy also warned that Debian 10 is end-of-life, so detection may be incomplete.
 
 ## Evidence
-- Screenshots: (add)
-- Trivy report: (add file or excerpt)
-- Example findings: (CVE IDs and packages)
+- [GitHub Actions run](https://github.com/ishikasharma05/kube-shield-x/actions/runs/45612353291)
+- The committed evidence does not include the detailed Trivy report or CVE/package excerpts, so no specific vulnerabilities are claimed here.
 
 ## Conclusion
-A vulnerable or unsupported base image cannot pass CI. With branch protection requiring this check, it cannot be merged.
+A vulnerable or unsupported base image failed this CI run. To make that a merge gate, configure branch protection to require the `image-security` check.
