@@ -31,6 +31,7 @@ kubectl delete --context "$context" role/security-api-reader rolebinding/securit
 helm upgrade --install security-api "$repo_root/helm/security-api" \
   --kube-context "$context" \
   --namespace app \
+  --take-ownership \
   --wait \
   --timeout 5m
 

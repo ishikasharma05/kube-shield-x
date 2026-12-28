@@ -27,7 +27,7 @@ cd kube-shield-x
 ./scripts/kind-up.sh
 ```
 
-The script creates the `kubeshield` Kind cluster if it does not already exist, applies the namespace/quota/service-account manifests, installs the Helm release, waits for the deployment, and checks the health endpoint.
+The script creates the `kubeshield` Kind cluster if it does not already exist, applies the namespace/quota/service-account manifests, installs or upgrades the Helm release, waits for the deployment, and checks the health endpoint. It takes Helm ownership of existing same-named chart resources in the `app` namespace to support migration from the original manual setup; use it only in the dedicated KubeShield demo namespace.
 
 Try the endpoints:
 
